@@ -1,0 +1,6 @@
+E:\F24\Done\53_اية\3_IPG203_TIC_F24\Pet.Lib\bin\Debug\Pet.Lib.dll
+E:\F24\Done\53_اية\3_IPG203_TIC_F24\Pet.Lib\bin\Debug\Pet.Lib.pdb
+E:\F24\Done\53_اية\3_IPG203_TIC_F24\Pet.Lib\obj\Debug\Pet.Lib.csproj.AssemblyReference.cache
+E:\F24\Done\53_اية\3_IPG203_TIC_F24\Pet.Lib\obj\Debug\Pet.Lib.csproj.CoreCompileInputs.cache
+E:\F24\Done\53_اية\3_IPG203_TIC_F24\Pet.Lib\obj\Debug\Pet.Lib.dll
+E:\F24\Done\53_اية\3_IPG203_TIC_F24\Pet.Lib\obj\Debug\Pet.Lib.pdb
